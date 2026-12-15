@@ -14,6 +14,7 @@ public class Book{
     Integer bookId;
     String bookName;
     String bookAuthor;
+    int a=10;
 
 
 
