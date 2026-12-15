@@ -15,6 +15,7 @@ public class Book{
     String bookName;
     String bookAuthor;
     int a=10;
+  int b=20;
 
 
 
